@@ -1,0 +1,78 @@
+[alias]
+	# Status
+	s = status
+	st = status
+	
+	# Commit
+	c = commit
+	cm = commit -m
+	ca = commit -a
+	cam = commit -am
+	amend = commit --amend
+	
+	# Branch
+	b = branch
+	ba = branch -a
+	bd = branch -d
+	bD = branch -D
+	
+	# Checkout
+	co = checkout
+	cob = checkout -b
+	
+	# Add
+	a = add
+	aa = add --all
+	ap = add -p
+	
+	# Diff
+	d = diff
+	ds = diff --staged
+	dc = diff --cached
+	
+	# Log
+	l = log
+	lg = log --graph --oneline --decorate --all
+	lp = log -p
+	lo = log --oneline
+	
+	# Pull/Push
+	pl = pull
+	ps = push
+	pso = push origin
+	plr = pull --rebase
+	
+	# Fetch
+	f = fetch
+	fa = fetch --all
+	
+	# Merge
+	m = merge
+	mnf = merge --no-ff
+	
+	# Rebase
+	rb = rebase
+	rbi = rebase -i
+	rbc = rebase --continue
+	rba = rebase --abort
+	
+	# Stash
+	st = stash
+	stp = stash pop
+	stl = stash list
+	sta = stash apply
+	
+	# Remote
+	r = remote
+	rv = remote -v
+	
+	# Reset
+	rs = reset
+	rsh = reset --hard
+	rss = reset --soft
+	
+	# Show
+	sh = show
+	
+	# Clean
+	cl = clean -fd
